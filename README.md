@@ -47,6 +47,12 @@
   <img src="/github-metrics.svg" alt="GitHub Metrics">
 </picture>
 
+### Isometric Commit Calendar
+
+<picture>
+  <img src="/github-isocalendar.svg" alt="Isometric Commit Calendar">
+</picture>
+
 ### Languages Activity
 
 <picture>

@@ -14,12 +14,14 @@ jobs:
 
       # Base metrics
       - uses: lowlighter/metrics@latest
+        continue-on-error: true
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: github-metrics.svg
 
       # Isometric commit calendar
       - uses: lowlighter/metrics@latest
+        continue-on-error: true
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: github-isocalendar.svg
@@ -29,6 +31,7 @@ jobs:
 
       # Languages activity
       - uses: lowlighter/metrics@latest
+        continue-on-error: true
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: github-languages.svg
@@ -37,11 +40,12 @@ jobs:
           plugin_languages_ignored: html, css
           plugin_languages_sections: most-used, recently-used
           plugin_languages_details: lines, bytes-size, percentage
-          plugin_languages_analysis_timeout: 15
+          plugin_languages_analysis_timeout: 5
           plugin_languages_recent_days: 14
 
       # Starred topics
       - uses: lowlighter/metrics@latest
+        continue-on-error: true
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: github-topics.svg
@@ -52,6 +56,7 @@ jobs:
 
       # Coding habits and activity
       - uses: lowlighter/metrics@latest
+        continue-on-error: true
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: github-habits.svg
