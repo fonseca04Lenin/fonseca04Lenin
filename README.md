@@ -13,6 +13,8 @@
 
 <p align="center"><i>Looking for new-grad Software Engineer roles · open to relocating (Chicago, Dallas, New York, SF, Seattle)</i></p>
 
+I build software that has to be right when real things depend on it. Last summer I wrote the system that sends ballots to a printer for an election-software company. Before that I worked on websites that serve millions of customers at an insurance company, and on a startup's first app. On my own time I build tools around money and markets, like a pretend-money trading league where robots compete and explain every trade in plain English. I just graduated from the University of Nebraska at Omaha with degrees in Computer Science and Artificial Intelligence, and I'm looking for my first full-time engineering job.
+
 ---
 
 ## What I've built at work
